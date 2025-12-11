@@ -1,0 +1,605 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgba(0, 0, 0, 0.377);
+    padding: 0;
+    margin: 0;
+}
+.contener{
+    width: 100%;
+    padding: 0px ;
+    margin: 0 auto;
+}
+header{
+    backdrop-filter:blur(10px);
+    border: 3px solid white;
+    border-radius: 20px;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    position: fixed;
+    color: white;
+    align-items: center;
+}
+header ul{
+    margin: 300px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    align-items: center;
+    list-style: none;
+    font-size: 25px;
+}
+header ul a{
+    color: white;
+    list-style: none;
+    text-decoration: none;
+    
+}
+header ul a:active{
+    color: red;
+    text-shadow: 3px 5px 3px rgb(255, 255, 255);
+    transform: scale(1.1);
+    transition: 1.3s;
+}
+header ul a:hover{
+    color: rgb(149, 194, 0);
+    text-shadow: 3px 5px 3px black;
+    transform: scale(1.1);
+    transition: 1.2s;
+}
+#Home{
+    margin-bottom: 0px;
+    width: 100%;
+    align-items: center;
+    background-image:linear-gradient( to left,black,green);
+    color: white;
+}
+#Home .main{
+    align-items: center;
+    text-align: start;
+    display: flex;
+    justify-content: space-around;
+}
+#Home .main button {
+    background-color: green;
+    text-decoration: none;
+    color: white; 
+    width: 100px ; 
+    border-radius: 10px ;
+    height: 20px;
+}
+#Home .main .right{
+    width: 900px;
+    height: 200px ;
+    font-weight: 300px;
+    font-size: 25px ;
+}
+#Home .main button:hover{
+    background-color: red;
+    box-shadow: 3px 5px 3px black;
+    transform: scale(1.1);
+    transition: 1.2s;
+}
+#Abount{
+    margin-bottom: 0px;
+}
+#Abount h1{
+    text-align: center;
+    font-size: 25px ;
+    color: red;
+    align-items: center;
+    margin: 20px ;
+}
+#Abount h1:hover{
+    color: rgb(0, 42, 255);
+    text-shadow: 3px 5px 3px black;
+    transform: scale(1.1);
+    transition: 1.2s;
+    cursor: pointer;
+    text-align: center;
+    align-items: center;
+}
+
+#Abount ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    align-items: center;
+    margin: 20px;
+    gap: 20px;
+}
+#Abount ul li {
+    text-align: center;
+    overflow: hidden;
+    height: 250px;
+    width: 300px;
+    border: 3px solid black;
+    border-radius: 15px;
+}
+#Abount ul li p{
+    font-size: 20px;
+}
+#Abount ul li h2{
+    text-align: center;
+    margin: 20px;
+}
+#mars{
+    background-image: url(https://mir-s3-cdn-cf.behance.net/projects/404/53ca34122308973.Y3JvcCwzNTA0LDI3NDEsODI0LDI2OA.jpg);
+    background-repeat: no-repeat;
+    background-size: cover
+}
+#mars h1{
+    text-align: center;
+    color: rgb(169, 5, 5);
+}
+#mars h1:hover{
+    text-shadow: 3px 5px 3px rgb(255, 255, 255);
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 1.2s;
+}
+#mars .matn p {
+    color: white;
+    font-size: 35px;
+    width: 600px;
+    margin: 20px ;
+}
+#learning{
+    color: rgb(116, 0, 0);
+}
+#mars .rasm img{
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+}
+.main-2{
+    margin: 20px ;
+    display: flex;
+    justify-content: space-between;
+}
+.main-3{
+    display: flex;
+    justify-content: space-around;
+}
+#learning .ishi{
+    margin: 50px;
+    overflow: hidden;
+    height: 430px;
+    width: 300px;
+    text-align: center;
+    border: 3px solid black;
+}
+#learning .ishi:hover{
+    transition: 1.2s;
+    transform: scale(1.1);
+    box-shadow: 4px 6px 4px black;
+}
+.ishi img{
+    width: 300px;
+}
+#learning .ishi button{
+    background-color: rgb(255, 77, 0);
+    border-radius: 10px;
+    width: 90px;
+    height: 20px;
+}
+.ishi{
+    border-radius: 20px;
+}
+.ishi a{
+    text-decoration: none;
+    color: white;
+}
+#learning .ishi button:hover{
+    background-color: red;
+    color:white;
+    box-shadow: 5px 6px 5px black;
+    transform: scale(1.1);
+    transition: 1.2s;
+}
+.ishi-2{
+    width: 300px;
+    height: 430px;
+    overflow: hidden;
+    border: 3px solid black;
+    text-align: center;
+    margin: 50px;
+}
+.ishi-2 img{
+    width: 300px;
+}
+.ishi-2 button{
+    background-color: darkgreen;
+    border-radius: 10px;
+    margin: 10px;
+    width: 90px;
+    height: 20px;
+    text-decoration: none;
+}
+.ishi-2 button:hover{
+    transition: 1.2s;
+    transform: scale(1.1);
+    box-shadow: 4px 6px 4px black;
+    background-color: darkred;
+}
+.ishi-2:hover{
+    transition: 1.2s;
+    transform: scale(1.1);
+    box-shadow: 4px 6px 4px black;
+}
+.ishi-2{
+    border-radius: 20px;
+}
+.ishi-2 a {
+    color: white;
+    text-decoration: none;
+}
+#learning{
+    background-image: url(https://www.gazeta.uz/media/img/2025/03/qbZEnm17422777575153_b.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.ishi-3{
+    position:static;
+    width: 300px;
+    height: 430px;
+    border: 3px solid black;
+}
+.ishi-3{
+    text-align: center;
+    margin: 50px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.ishi-3 button{
+    margin: 20px;
+    height: 20px;
+    width: 90px;
+    border-radius: 10px;
+    background-color: darkolivegreen;
+}
+.ishi-3 a {
+    text-decoration: none;
+}
+.ishi-3:hover{
+    box-shadow: 4px 6px 4px black;
+    cursor: pointer;
+    transition: 1.2s;
+    transform: scale(1.1);
+}
+.ishi-3 button:hover{
+    transition: 1.2s;
+    transform: scale(1.1);
+    box-shadow: 4px 6px 4px black;
+    background-color: darkcyan;
+}
+.main-4{
+    align-items: center;
+    margin: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.ishi-4 a {
+    text-decoration: none;
+}
+.ishi-4{
+    border-radius: 20px;
+    text-align: center;
+    overflow: hidden;
+    height: 430px;
+    width: 300px;
+    border: 3px solid black;
+}
+.ishi-4:hover{
+    box-shadow: 4px 6px 4px black;
+    cursor: pointer;
+    transition: 1.2s;
+    transform: scale(1.1);
+}
+.ishi-4 button:hover{
+    box-shadow: 4px 6px 4px black;
+    transition: 1.2s;
+    transform: scale(1.1);
+    background-color: darkslategrey;
+}
+.ishi-4 button{
+    text-decoration: none;
+    height: 20px;
+    width: 90px;
+    border-radius: 10px;
+    background-color: darkorange;
+}
+.ishi-4 img{
+    height: 200px;
+    width: 300px;
+}
+.main-5{
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+    height: 430px;
+    overflow: hidden;
+    border: 3px solid black;
+}
+.main-5:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 1.2s;
+    box-shadow: 4px 6px 4px black;
+}
+.main-5 button{
+    text-decoration: none;
+    border-radius: 10px ;
+    background-color: darkgoldenrod;
+    width: 90px;
+    height: 20px;
+}
+.main-5 button:hover{
+    background-color: darkkhaki;
+    transition: 1.2s;
+    transform: scale(1.1);
+    box-shadow: 4px 6px 4px black;
+}
+.main-5 img{
+    width: 300px;
+    height: 200px;
+}
+.main-4 a {
+    text-decoration: none;
+}
+.main-6{
+    border-radius: 20px;
+    text-align: center;
+    overflow: hidden;
+    width: 300px;
+    height: 430px;
+    border: 3px solid black;
+}
+.main-6:hover{
+    box-shadow: 4px 6px 4px black;
+    cursor: pointer;
+    transition: 1.2s;
+    transform: scale(1.1);
+}
+.main-6 button{
+    height: 20px;
+    width: 90px;
+    border-radius: 10px;
+    background-color: darkslategray;
+}
+.main-6 button:hover{
+    background-color: darkred;
+    transform: scale(1.1);
+    transition: 1.2s;
+    box-shadow: 4px 6px 4px black;
+}
+.main-6 a {
+    text-decoration: none;
+}
+.main-6 img{
+    width: 300px;
+    height: 200px;
+}
+#Abount{
+    height: 400px;
+    color: white;
+    background-image: linear-gradient(to right,black, rgb(0, 255, 115));
+}
+#profil{
+    height: 700px;
+    background-image: linear-gradient(to left, white,red);
+}
+.box{
+    background-color: rgb(46, 46, 46);
+    filter: grayscale(100%);
+    text-align: center;
+    overflow: hidden;
+    color: white;
+    border: 3px solid black;
+    border-radius: 40%;
+    width: 300px;
+    height: 500px;
+}
+.box img{
+    margin: 40px;
+    height: 150px;
+    width: 150px;
+}
+.box h1{
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.box p {
+    font-size: 25px;
+}
+.box:hover{
+    color: rgb(0, 17, 255)  ;
+    cursor: pointer;
+    transition: 1s;
+    filter: none;
+}
+#profil h1{
+    margin:30px;
+    font-size: 50px;
+    text-align: center;
+}
+.box-1{
+    cursor: pointer;
+    color: white;
+    background-color: rgb(43, 42, 42);
+    filter: grayscale(100%);
+    overflow: hidden;
+    height: 500px;
+    width: 300px;
+    border-radius: 40%;
+    border: 3px solid black;
+}
+.box-1 img{
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    height: 250px;
+}
+.box-1 h1{
+    font-size: 50px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.box-1 p{
+    text-align: center;
+    font-size: 25px;
+}
+.box-1:hover{
+    filter: none;
+    transition: 1s;
+    color: rgb(0, 255, 51);
+}
+.main-katta{
+    margin: 90px;
+    gap: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.box-2{
+    cursor: pointer ;
+    filter: grayscale(100%);
+    background-color: rgb(41, 41, 41);
+    overflow: hidden;
+    height: 500px;
+    width: 300px;
+    border: 3px solid black;
+    border-radius: 40%;
+    color: white;
+}
+.box-2 img {
+    margin: 25px;
+    align-items: center;
+    height: 300px;
+    height: 150px;
+}
+.box-2 h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.box-2 p{
+    text-align: center;
+    font-size: 25px;
+}
+.box-2:hover{
+    transition: 1s;
+    filter: none;
+    color: yellow;
+}
+.box-3{
+    cursor: pointer;
+    background-color: rgb(42, 42, 42);
+    filter: grayscale(100%);
+    overflow: hidden;
+    border: 3px solid black;
+    border-radius: 40%;
+    width: 300px;
+    height: 500px;
+    color: white    ;
+}
+.box-3 p{
+    text-align: center;
+    font-size: 25px;
+}
+.box-3 h1{
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.box-3 img{
+    margin: 0 auto;
+    width: 300px;
+    height: 250px;
+}
+.box-3:hover{
+    color: darkgoldenrod;
+    filter: none;
+    transition: 1s;
+}
+.main-katta-2 li{
+        list-style: none;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    background-color: white; 
+    margin: 40px; 
+}
+.main-katta-2{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+.rasm{
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
+.katta-2{
+    margin: 0 auto;
+    text-align: start;
+    align-items: center;
+}
+.katta-2 input {
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+    width:300px;
+    height: 30px;
+}
+.katta-2 textarea{
+    width: 300px;
+    height: 200px;
+    background-color: blue;
+    color: white;
+}
+.katta-2 input:hover{
+    background-color: rgb(17, 0, 77);
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 1.2s;
+    box-shadow: 4px -6px 4px black;
+}
+.katta-2 textarea:hover{
+    cursor: pointer;
+    box-shadow: 4px -6px 4px black;
+    background-color: darkblue;
+    transform: scale(1.1);
+    transition: 1.2s;
+}
+footer{
+    border: 3px solid white;
+    border-radius: 10px;
+    background-color: darkblue;
+    width: 100%;
+    height: 100%;
+}
+footer ul {
+    display: flex;
+    justify-content: space-around;
+}
+footer li{
+    list-style: none;
+    color: white;
+    list-style: none;
+    font-size: 30px;
+}
+footer a {
+        text-decoration: none;
+    color: white;
+}
+footer a:hover {
+    color: darkcyan;
+    transform: scale(1.1);
+    transition: 1.2s;
+    text-shadow: 3px 5px 3px black;
+}
